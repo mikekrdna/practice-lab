@@ -1,0 +1,46 @@
+/* =========================================
+   ESTILOS GLOBALES
+   ========================================= */
+.caja-tema {
+  padding: 40px;
+  transition: all 0.3s ease;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+/* =========================================
+   TEMAS (CLARO / OSCURO)
+   ========================================= */
+.modo-claro {
+  background-color: #eee;
+  color: #222;
+}
+
+.modo-oscuro {
+  background-color: #222;
+  color: #eee;
+}
+
+/* =========================================
+   COMPONENTE BORRAR
+   ========================================= */
+.caja-borrar {
+  padding: 40px;
+  margin-top: 10px;
+  /* Esta transición controla la suavidad de la animación */
+  transition: all 0.5s ease;
+}
+
+/* ESTADO 1: VISIBLE */
+.visible {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+/* ESTADO 2: OCULTO */
+.oculto {
+  opacity: 0;
+  transform: translateY(-20px); /* Se mueve hacia arriba */
+  pointer-events: none;         /* Bloquea clicks */
+}

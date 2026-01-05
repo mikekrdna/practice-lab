@@ -1,0 +1,89 @@
+/* index.css */
+
+/* 1. Reseteo básico y fuente global */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+
+/* 2. Estilos del contenedor principal */
+.contenedor {
+  padding: 30px;
+  min-height: 100vh;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column; /* Organiza todo en una columna vertical */
+  align-items: center;    /* Centra los elementos horizontalmente */
+}
+
+/* 3. Modo Oscuro / Claro */
+.modo-claro {
+  background-color: #f0f0f0; /* Un gris muy clarito se ve mejor que blanco puro */
+  color: #333;
+}
+
+.modo-oscuro {
+  background-color: #222;
+  color: #eee;
+}
+
+/* 4. Formulario (Input + Botón) */
+.formulario {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input-tarea {
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px; /* Bordes redondeados */
+  flex-grow: 1; /* Ocupa todo el espacio posible */
+}
+
+.boton {
+  padding: 10px 20px;
+  cursor: pointer;
+  background-color: #646cff; /* Azul React */
+  border: none;
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+
+.boton:hover {
+  background-color: #535bf2;
+}
+
+/* 5. Lista de Tareas */
+.lista-sin-puntos {
+  list-style-type: none;
+  padding: 0;
+}
+
+.item-tarea {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgba(128, 128, 128, 0.1); /* Fondo semitransparente */
+  margin-bottom: 8px;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.boton-eliminar {
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+.boton-eliminar:hover {
+  background-color: #ff0000;
+}
