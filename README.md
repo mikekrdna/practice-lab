@@ -1,16 +1,30 @@
-# React + Vite
+# 📝 Lista de Tareas (To-Do List) con React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Una aplicación web interactiva para gestionar tareas diarias. Permite agregar, eliminar, marcar como completadas y persiste los datos para que no se pierdan al recargar la página.
 
-Currently, two official plugins are available:
+Este proyecto fue creado para practicar conceptos fundamentales de React como el manejo de Estado (`useState`), Efectos (`useEffect`) y componentes modulares.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Características
 
-## React Compiler
+- **Agregar Tareas:** Permite ingresar texto y añadirlo a la lista (soporta tecla Enter).
+- **Validaciones:** - No permite tareas vacías.
+  - Detecta y evita tareas duplicadas.
+- **Persistencia de Datos:** Uso de `LocalStorage` para guardar las tareas automáticamente.
+- **Interacción:** - Clic en el texto para tachar/destachar (marcar completada).
+  - Botón "X" para eliminar permanentemente.
+- **Modo Oscuro/Claro:** Botón para cambiar el tema de la interfaz.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tecnologías Usadas
 
-## Expanding the ESLint configuration
+- **React + Vite** (Entorno de desarrollo rápido)
+- **JavaScript (ES6+)**
+- **CSS3** (Estilos personalizados y diseño responsivo)
+- **HTML5**
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Cómo ejecutarlo localmente
+
+Si quieres probar este proyecto en tu computadora:
+
+1. Clona el repositorio:
+   ```bash
+   git clone [https://github.com/TU_USUARIO/react-lista-tareas.git](https://github.com/TU_USUARIO/react-lista-tareas.git)
