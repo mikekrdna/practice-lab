@@ -1,30 +1,35 @@
-# 📝 Lista de Tareas (To-Do List) con React
+# 🧪 React Learning Lab
 
-Una aplicación web interactiva para gestionar tareas diarias. Permite agregar, eliminar, marcar como completadas y persiste los datos para que no se pierdan al recargar la página.
+Bienvenido a mi laboratorio de código. Este repositorio documenta mi transición y aprendizaje técnico, donde aplico conceptos fundamentales y avanzados de **React** y **JavaScript**.
 
-Este proyecto fue creado para practicar conceptos fundamentales de React como el manejo de Estado (`useState`), Efectos (`useEffect`) y componentes modulares.
+Aquí encontrarás ejercicios prácticos, componentes experimentales y pequeñas aplicaciones que construyo mientras profundizo en el desarrollo Frontend.
 
-## ✨ Características
+## 🚀 Proyectos y Ejercicios Incluidos
 
-- **Agregar Tareas:** Permite ingresar texto y añadirlo a la lista (soporta tecla Enter).
-- **Validaciones:** - No permite tareas vacías.
-  - Detecta y evita tareas duplicadas.
-- **Persistencia de Datos:** Uso de `LocalStorage` para guardar las tareas automáticamente.
-- **Interacción:** - Clic en el texto para tachar/destachar (marcar completada).
-  - Botón "X" para eliminar permanentemente.
-- **Modo Oscuro/Claro:** Botón para cambiar el tema de la interfaz.
+### 1. Lista de Tareas (To-Do List)
+Una aplicación clásica para dominar el manejo del estado y la persistencia de datos.
+* **Conceptos clave:** `useState`, renderizado condicional, manejo de eventos de formulario.
+* **Persistencia:** Implementación de `localStorage` para guardar las tareas en el navegador del usuario para que no se pierdan al recargar.
 
-## 🛠️ Tecnologías Usadas
+### 2. [Próximos experimentos...]
+*(Este espacio se irá actualizando a medida que suba más prácticas de hooks, consumo de APIs o enrutamiento).*
 
-- **React + Vite** (Entorno de desarrollo rápido)
-- **JavaScript (ES6+)**
-- **CSS3** (Estilos personalizados y diseño responsivo)
-- **HTML5**
+---
 
-## 🚀 Cómo ejecutarlo localmente
+## 🛠 Stack Tecnológico
 
-Si quieres probar este proyecto en tu computadora:
+* **Lenguaje:** JavaScript (ES6+)
+* **Librería:** React
+* **Estilos:** CSS / CSS Modules
+* **Herramientas:** Vite / Create React App, Git.
 
-1. Clona el repositorio:
-   ```bash
-   git clone [https://github.com/TU_USUARIO/react-lista-tareas.git](https://github.com/TU_USUARIO/react-lista-tareas.git)
+---
+
+## 🧠 Objetivo del Repositorio
+Como Técnico en Informática, mi enfoque siempre ha sido la resolución de problemas (troubleshooting). Este repositorio es mi "banco de pruebas" para trasladar esa lógica al desarrollo de software, asegurándome de entender el *porqué* detrás de cada línea de código antes de implementarlo en proyectos más grandes.
+
+---
+
+## 👨‍💻 Autor
+Miguel Angel Cardona Galvez
+*IT Technician & Frontend Developer en formación*
